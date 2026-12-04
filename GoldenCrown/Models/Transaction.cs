@@ -2,7 +2,7 @@
 {
     public class Transaction
     {
-        public int id { get; set; }
+        public int Id { get; set; }
         public int SenderAccountId { get; set; }
         public int RecieverAccountId { get; set; }
         public DateTime CreatedAt { get; set; }
